@@ -1,0 +1,5 @@
+{
+  "name": "AI Color Match Demo",
+  "description": "A web demonstration of the AI Color Matching feature for mobile camera and gallery.",
+  "requestFramePermissions": []
+}
